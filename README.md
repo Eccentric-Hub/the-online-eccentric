@@ -1,4 +1,4 @@
-# The Online Eccentric
+# The Online Eccentric-2
 
 This repository is for the Shopify storefront at `theonlineeccentric2.myshopify.com`, an extension of the original Online Eccentric storefront. All six Eccentric Hub sites have already been created on Shopify; most of the work so far has been on the two Eccentric Nomad sites. This repository documents the role and story of the Online Eccentric 2 storefront. Its story follows Siera Quill's childhood and past before she meets Aster. Keep the storefront connected to the Online Eccentric identity while giving it a distinct role in the larger Eccentric Hub.
 
